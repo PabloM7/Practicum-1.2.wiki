@@ -80,8 +80,8 @@ Ya confirmamos que los indigenas ganan menos independientemente del sector en el
 <p align="center">
   <img src=https://www.utpl.edu.ec/manual_imagen/images/institucional/UTPL-INSTITUCIONAL-color.jpg />
 </p>
-### Conclusión
 
+### Conclusión
 En estas consultas comprobamos que existe una brecha salarial entre indigenas y mestizos que es considerable y en la que no incide ni el area en el que estan ubicados ni su nivel de estudio, ademas sabemos que los indigenas que se desempenan en los mismos grupos de ocupacion ganan menos que los mestizos, con esto podemos confirmar que existe descriminacion contra los indigenas al momento de remunerados o al momento de ser ascendidos
 
 Una de las formas en las que se muestra la discriminación mas habituales, es a la hora en la que las empresas presinden de sus empleados por lo que un indice de deseempleo mayor en los indigenas seria una indicio de racismo          
