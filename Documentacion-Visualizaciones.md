@@ -61,7 +61,7 @@ Una de las formas en las que se muestra la discrimanacion en el dia a dia es a l
 ### Porcentaje de desempleo indígena en el área urbana y rural
 Generalmente, se tiene la creencia que los indígenas viven en su mayoria en el área rural, mientras que los mestizos en el area urbana, por lo que el deseempleo deberia proporcional a esto
 <p align="center">
-  <img src=https://www.utpl.edu.ec/manual_imagen/images/institucional/UTPL-INSTITUCIONAL-color.jpg />
+  <img src=https://github.com/PabloM7/Practicum-1.2/blob/master/images/img3.jpeg />
 </p>
 En las ultimas decadas los indigenas han empezado a migrar a las ciudades en busca de mejores oportunidades, sim embargo no todos han encontrado estas oportunidades ya que en la grafica vemos que existe un mayor deseempleo para los indigenas en el area urbana en contraste en los mestizos tambien existe un mayor indice de desempleo en el area urbana ya que la mayoria no suele migrar por lo que se quedan buscando oportunidades en su ciudad natal
 
@@ -69,16 +69,16 @@ En las ultimas decadas los indigenas han empezado a migrar a las ciudades en bus
 
 Ahora ya sabemos que los mestizos ganan mas que los indigenas, los indigenas se encuentran ubicados en su mayoria en el area rural por lo que los indigenas recien graduados o que emigraron por sus estudios buscan estar cerca de su familia por lo que podrian buscar empleo cerca de estas zonas, historicamente la zona urbana tiene empleos mejor pagados que la rural, por lo que queremos ver si esto podria explicar los datos anteriores
 <p align="center">
-  <img src=https://www.utpl.edu.ec/manual_imagen/images/institucional/UTPL-INSTITUCIONAL-color.jpg />
+  <img src=https://github.com/PabloM7/Practicum-1.2/blob/master/images/img1.jpeg  />
 </p>
 En esta consulta podemos confirmar que los indigenas ganan menos que los mestizos en el area urbana y rural, por lo que seguimos viendo que la brecha salarial sigue existiendo independientemente del area urbana o rural
 
-### Media de ingresos de indigenas segun el nivel de instruccion
+### Media de ingresos de indigenas segun el grupo de ocupacion
 
 Ya confirmamos que los indigenas ganan menos independientemente del sector en el que viven, ahora podemos suponer que esto es debido a que ganan menos al no tener el mismo nivel de educacion, por lo que debemos verificar si esta hipotesis es valida
       
 <p align="center">
-  <img src=https://www.utpl.edu.ec/manual_imagen/images/institucional/UTPL-INSTITUCIONAL-color.jpg />
+  <img src=https://github.com/PabloM7/Practicum-1.2/blob/master/images/img2.jpeg  />
 </p>
 
 ### Conclusión
