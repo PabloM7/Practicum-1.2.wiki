@@ -51,4 +51,37 @@ Y de estos resultados pudimos observar que la gran mayoría de trabajadores meno
 Como la mayoría de personas en el país culminan sus estudios a los 18 años, pudimos llegar a la conclusión de que en general los trabajadores menores de edad en su mayoría no ven sus estudios interrumpidos por un trabajo.  
 
 
-                
+### Panorama histórico vs actual de los indígenas
+
+En el Ecuador historicamente los indígenas han sido catalogados como uno de los grupos más vulnerable desde la conquista de los españoles, desde entonces este grupo étnico ha sido discriminado, al otro lado de la balanza tenemos a los mestizos quienes en la actualidad son el grupo etnico comun en el pais y muchos lo consideran como el privilegiado ya que en su mayoria se encuentra ubicados en areas centricas de las provincias lo que se los pfrece gran ventaja economica, mientras que los indigenas se encuentran relegados a las areas rurales
+
+Actualmente existe la creencia de que estas diferencias ya quedaron en el pasado, los ultimos gobiernos del Ecuador han impulsado distintas campañas con este propósito como es la del Buen vivir (Sumak Kawsay), de la misma manera también se han hecho muchas campañas de alfabetización, orientados para estos sectores, sumado a esto tenemos las distintas campañas de información del gobierno nacional que dan a entender que esta problemática social ha sido resuelta, por lo que buscaremos datos en ambos grupos sociales para despues compararlos y llegar a una conclusion lo mas acertada posible.
+
+Una de las formas en las que se muestra la discrimanacion en el dia a dia es a la hora en la que las empresas presinden de sus empleados por lo que un indice de deseempleo mayor en los indigenas seria una indicio de racismo.
+### Porcentaje de desempleo indígena en el área urbana y rural
+Generalmente, se tiene la creencia que los indígenas viven en su mayoria en el área rural, mientras que los mestizos en el area urbana, por lo que el deseempleo deberia proporcional a esto
+<p align="center">
+  <img src=https://www.utpl.edu.ec/manual_imagen/images/institucional/UTPL-INSTITUCIONAL-color.jpg />
+</p>
+En las ultimas decadas los indigenas han empezado a migrar a las ciudades en busca de mejores oportunidades, sim embargo no todos han encontrado estas oportunidades ya que en la grafica vemos que existe un mayor deseempleo para los indigenas en el area urbana en contraste en los mestizos tambien existe un mayor indice de desempleo en el area urbana ya que la mayoria no suele migrar por lo que se quedan buscando oportunidades en su ciudad natal
+
+### Media de ingresos de indigenas segun la zona urbana o rural
+
+Ahora ya sabemos que los mestizos ganan mas que los indigenas, los indigenas se encuentran ubicados en su mayoria en el area rural por lo que los indigenas recien graduados o que emigraron por sus estudios buscan estar cerca de su familia por lo que podrian buscar empleo cerca de estas zonas, historicamente la zona urbana tiene empleos mejor pagados que la rural, por lo que queremos ver si esto podria explicar los datos anteriores
+<p align="center">
+  <img src=https://www.utpl.edu.ec/manual_imagen/images/institucional/UTPL-INSTITUCIONAL-color.jpg />
+</p>
+En esta consulta podemos confirmar que los indigenas ganan menos que los mestizos en el area urbana y rural, por lo que seguimos viendo que la brecha salarial sigue existiendo independientemente del area urbana o rural
+
+### Media de ingresos de indigenas segun el nivel de instruccion
+
+Ya confirmamos que los indigenas ganan menos independientemente del sector en el que viven, ahora podemos suponer que esto es debido a que ganan menos al no tener el mismo nivel de educacion, por lo que debemos verificar si esta hipotesis es valida
+      
+<p align="center">
+  <img src=https://www.utpl.edu.ec/manual_imagen/images/institucional/UTPL-INSTITUCIONAL-color.jpg />
+</p>
+### Conclusión
+
+En estas consultas comprobamos que existe una brecha salarial entre indigenas y mestizos que es considerable y en la que no incide ni el area en el que estan ubicados ni su nivel de estudio, ademas sabemos que los indigenas que se desempenan en los mismos grupos de ocupacion ganan menos que los mestizos, con esto podemos confirmar que existe descriminacion contra los indigenas al momento de remunerados o al momento de ser ascendidos
+
+Una de las formas en las que se muestra la discriminación mas habituales, es a la hora en la que las empresas presinden de sus empleados por lo que un indice de deseempleo mayor en los indigenas seria una indicio de racismo          
