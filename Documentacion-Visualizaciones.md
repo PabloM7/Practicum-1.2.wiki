@@ -74,9 +74,11 @@ Se cree que los indigenas no suelen ser tratados con equidad al momento de ser p
   <img src=https://github.com/PabloM7/Practicum-1.2/blob/master/images/img2.jpeg  />
 </p>
 podemos observar la media de ingresos por cada grupo de ocupacion, en general vemos que en los mismos campos los indigenas ganan menos que los mestizos esto puede ser debido a que los mestizos pueden ocupar cagos mas altos en los mismos campos, mientras que a los indigenas los relegan a cargos bajos y no suelen conseguir ascensos, esto es otro indicio de discriminacio
+
 ### Media de ingresos de indigenas segun la zona urbana o rural
 
 Ahora ya sabemos que los mestizos ganan mas que los indigenas, los indigenas se encuentran ubicados en su mayoria en el area rural por lo que los indigenas recien graduados o que emigraron por sus estudios buscan estar cerca de su familia por lo que podrian buscar empleo cerca de estas zonas, historicamente la zona urbana tiene empleos mejor pagados que la rural, por lo que queremos ver si esto podria explicar los datos anteriores
+
 <p align="center">
   <img src=https://github.com/PabloM7/Practicum-1.2/blob/master/images/img1.jpeg  />
 </p>
