@@ -65,21 +65,16 @@ Generalmente, se tiene la creencia que los indígenas viven en su mayoria en el 
 </p>
 En las ultimas decadas los indigenas han empezado a migrar a las ciudades en busca de mejores oportunidades, sim embargo no todos han encontrado estas oportunidades ya que en la grafica vemos que existe un mayor deseempleo para los indigenas en el area urbana en contraste en los mestizos tambien existe un mayor indice de desempleo en el area urbana ya que la mayoria no suele migrar por lo que se quedan buscando oportunidades en su ciudad natal
 
-### Media de ingresos de indigenas segun la zona urbana o rural
-
-Ahora ya sabemos que los mestizos ganan mas que los indigenas, los indigenas se encuentran ubicados en su mayoria en el area rural por lo que los indigenas recien graduados o que emigraron por sus estudios buscan estar cerca de su familia por lo que podrian buscar empleo cerca de estas zonas, historicamente la zona urbana tiene empleos mejor pagados que la rural, por lo que queremos ver si esto podria explicar los datos anteriores
-<p align="center">
-  <img src=https://github.com/PabloM7/Practicum-1.2/blob/master/images/img1.jpeg  />
-</p>
-En esta consulta podemos confirmar que los indigenas ganan menos que los mestizos en el area urbana y rural, por lo que seguimos viendo que la brecha salarial sigue existiendo independientemente del area urbana o rural
 
 ### Media de ingresos de indigenas segun el grupo de ocupacion
 
-Ya confirmamos que los indigenas ganan menos independientemente del sector en el que viven, ahora podemos suponer que esto es debido a que ganan menos al no tener el mismo nivel de educacion, por lo que debemos verificar si esta hipotesis es valida
+Se cree que los indigenas no suelen ser tratados con equidad al momento de ser pagados con diferencia a otros grupos que suelen ser denominados privilegiados por lo que intentaremos averiguar si esto es verdad
       
 <p align="center">
   <img src=https://github.com/PabloM7/Practicum-1.2/blob/master/images/img2.jpeg  />
 </p>
+podemos observar la media de ingresos por cada grupo de ocupacion, en general vemos que en los mismos campos los indigenas ganan menos que los mestizos esto puede ser debido a que los mestizos pueden ocupar cagos mas altos en los mismos campos, mientras que a los indigenas los relegan a cargos bajos y no suelen conseguir ascensos, esto es otro indicio de discriminacio
+
 
 ### Conclusión
 En estas consultas comprobamos que existe una brecha salarial entre indigenas y mestizos que es considerable y en la que no incide ni el area en el que estan ubicados ni su nivel de estudio, ademas sabemos que los indigenas que se desempenan en los mismos grupos de ocupacion ganan menos que los mestizos, con esto podemos confirmar que existe descriminacion contra los indigenas al momento de remunerados o al momento de ser ascendidos
